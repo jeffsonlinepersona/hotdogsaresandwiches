@@ -3480,6 +3480,59 @@
       "catalog": 207
     },
     {
+      "id": "italian-combo",
+      "rank": "species",
+      "parent": "lamina",
+      "scientific": "Lamina italica",
+      "common": "Italian combo hero",
+      "verdict": "Sandwich",
+      "short": "Thin-sliced Italian meats folded in layers inside one whole hero roll, with cheese and peppers. Sheets are a sheet filling, so genus Lamina, beside the cold cut combo, which it regards as a distant and less interesting relative.",
+      "aliases": [
+        "italian combo",
+        "italian hero",
+        "italian sub",
+        "italian sandwich",
+        "italian combo hero",
+        "italian",
+        "combo hero"
+      ],
+      "status": "ruled",
+      "ruled_on": "2026-12-04",
+      "catalog": 363
+    },
+    {
+      "id": "italian-combo-neoeboracensis",
+      "rank": "variety",
+      "parent": "italian-combo",
+      "scientific": "L. i. neoeboracensis",
+      "common": "New York cart Italian",
+      "verdict": "Sandwich",
+      "identified_by": "Minevich Field Survey Services",
+      "short": "Sheet fillings in quantity: salami, ham and probably capicola, folded in strata, a geological record of the deli counter. Interbedded with fresh mozzarella and roasted red peppers in olive oil, in a cornmeal-dusted hero roll. Sealed in foil before release.",
+      "long": "Found on Manhattan street corners, within sight of a yellow cab and never far from a pigeon. It travels from cart to curb in under a minute, sealed in a thin sheet of aluminum foil. New Yorkers call this tin foil, a name the material outgrew decades ago. The foil is not food: under the vessel rule, a wrapper never changes a classification. In the field, however, it is diagnostic. It holds the specimen together, keeps out pigeons, and lets it be carried one-handed across a crosswalk at the pace the city requires. Unwrapping it on the sidewalk is a field technique, not a preparation (see the table rule). Shares its corner with the dirty water dog, a cousin from the next cart over, and competes for territory with pizza rat, which has been observed taking larger prey.",
+      "aliases": [
+        "new york italian",
+        "ny italian",
+        "cart italian",
+        "food cart sandwich",
+        "new york italian hero",
+        "italian hero new york",
+        "foil sandwich"
+      ],
+      "status": "ruled",
+      "ruled_on": "2026-12-04",
+      "catalog": 364,
+      "images": [
+        {
+          "src": "images/ny-italian-hero-photo-1.jpg",
+          "kind": "photo",
+          "credit": "Minevich",
+          "w": 1200,
+          "h": 1594
+        }
+      ]
+    },
+    {
       "id": "tortilladae",
       "rank": "family",
       "parent": "integriformes",

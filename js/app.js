@@ -396,6 +396,7 @@
     var meta = '<dl class="kv" style="grid-template-columns:120px minmax(0,1fr)">' +
       '<dt>Catalog</dt><dd>' + esc(catalogNo(n)) + '</dd>' +
       (n.trait ? '<dt>Defining trait</dt><dd>' + esc(n.trait) + '</dd>' : '') +
+      (n.identified_by ? '<dt>Identified by</dt><dd>' + esc(n.identified_by) + '</dd>' : '') +
       '<dt>Collected by</dt><dd>' + esc(imgs.length ? collector : 'Awaiting a wild specimen') + '</dd>' +
       '<dt>' + (n.status === 'species inquirenda' ? 'Recorded' : 'Ruled') + '</dt><dd>' + esc(fmtDate(n.ruled_on)) + '</dd></dl>';
 
