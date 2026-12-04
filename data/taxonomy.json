@@ -3505,7 +3505,7 @@
       "rank": "variety",
       "parent": "italian-combo",
       "scientific": "L. i. neoeboracensis",
-      "common": "New York cart Italian",
+      "common": "New York Cart Italian",
       "verdict": "Sandwich",
       "identified_by": "Minevich Field Survey Services",
       "short": "Sheet fillings in quantity: salami, ham and probably capicola, folded in strata, a geological record of the deli counter. Interbedded with fresh mozzarella and roasted red peppers in olive oil, in a cornmeal-dusted hero roll. Sealed in foil before release.",
@@ -3523,6 +3523,16 @@
       "ruled_on": "2026-12-04",
       "catalog": 364,
       "images": [
+        {
+          "src": "images/ny-italian-hero-plate.jpg",
+          "kind": "plate",
+          "label": "Pl. IV",
+          "credit": "Minevich",
+          "caption": "Illustration by Minevich",
+          "date": "2026-12-04",
+          "w": 1200,
+          "h": 1374
+        },
         {
           "src": "images/ny-italian-hero-photo-1.jpg",
           "kind": "photo",
